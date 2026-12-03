@@ -5,7 +5,7 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 import time
 
-url = "https://docs.google.com/forms/d/e/1FAIpQLSc2Zkbh-tYM76eVCgtRyoViZvz2GQczv6XzfkN8obbPV7RSlQ/viewform?pli=1"
+url = "https://docs.google.com/forms/d/e/1FAIpQLSd35qWfmDGOJq6c-2szVD8M2egc20tZnmjtndABaLoe1_-uyg/viewform?fbzx=-4631645369598980089"
 
 options = webdriver.ChromeOptions()
 options.add_argument("--start-maximized")
@@ -32,7 +32,7 @@ for i in range(veces):
         # Selecciona la opción por aria-label
         opcion = wait.until(
             EC.element_to_be_clickable(
-                (By.XPATH, "//div[@role='checkbox' and @aria-label='3 Ilhuitl Sánchez Romero']")
+                (By.XPATH, "//div[@role='radio' and @aria-label='Área: Dirección General de Recursos Materiales, Servicios y Obra Pública (Sistemas de Nómina)                                   Participante: Héctor Gabriel Serralde Valencia']")
             )
         )
         driver.execute_script("arguments[0].scrollIntoView({behavior: 'smooth', block: 'center'});", opcion)
